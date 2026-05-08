@@ -1,0 +1,90 @@
+.student-detail {}
+
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.detail-header h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.detail-header p {
+  font-size: 13px;
+  color: var(--gray);
+  margin-top: 2px;
+}
+
+.detail-header > div {
+  flex: 1;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.detail-full {
+  grid-column: 1 / -1;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.info-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--gray);
+}
+
+.info-value {
+  font-size: 14px;
+  color: var(--dark);
+  font-weight: 500;
+}
+
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.summary-stat {
+  text-align: center;
+  padding: 16px 8px;
+  border-radius: var(--radius);
+}
+
+.summary-stat--success { background: #d1fae5; }
+.summary-stat--danger  { background: #fee2e2; }
+.summary-stat--warning { background: #fef3c7; }
+.summary-stat--info    { background: #dbeafe; }
+
+.summary-stat__value {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.summary-stat__label {
+  font-size: 12px;
+  color: var(--gray);
+  margin-top: 2px;
+}
